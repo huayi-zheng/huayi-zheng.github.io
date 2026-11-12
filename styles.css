@@ -41,19 +41,19 @@ body {
 }
 
 .navbar-nav .nav-link {
-    color: #B10508 !important;
+    color: #000000 !important;
     font-weight: 400;
     font-size: 1.3rem;
     transition: all 0.3s ease;
 }
 
 .navbar-nav .nav-link:hover {
-    color: #B10508 !important;
+    color: #000000 !important;
     text-decoration: underline;
 }
 
 .navbar-nav .nav-link.active {
-    color: #B10508 !important;
+    color: #000000 !important;
     font-weight: 600;
     text-decoration: underline;
 }

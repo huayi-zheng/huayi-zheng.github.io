@@ -120,3 +120,8 @@ nav a{font-size:16px;min-height:44px}
 @media(max-width:833px){.page-research>.research-band>.project{width:calc(100% - 48px)}}
 @media(max-width:640px){.page-research>.research-band>.project{width:calc(100% - 40px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* All Research content shares the title's 980px column. */
+.page-research>.research-topics,.page-research>.research-band>.project{width:min(980px,calc(100% - 64px));margin-inline:auto}
+@media(max-width:833px){.page-research>.research-topics,.page-research>.research-band>.project{width:calc(100% - 48px)}}
+@media(max-width:640px){.page-research>.research-topics,.page-research>.research-band>.project{width:calc(100% - 40px)}}

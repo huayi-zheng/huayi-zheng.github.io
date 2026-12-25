@@ -87,7 +87,7 @@ nav a{font-size:16px;min-height:44px}
 @media(max-width:833px){.project{width:calc(100% - 48px)}.project-layout{grid-template-columns:minmax(0,1fr);gap:30px}.project-figures{gap:20px}}
 @media(max-width:640px){.project{width:calc(100% - 40px);padding-block:40px}.project-heading{margin-bottom:24px}.project-figures .science-figure{padding:12px}}
 /* Separate intro/research through surfaces, and give related papers a full row. */
-.intro-band{background:var(--parchment)}
+.intro-band{background:var(--canvas)}
 .research-section{border-top:0;background:#fff}
 .research-card-freshwater figure{padding:0}
 .research-card-freshwater img{height:330px}
@@ -125,3 +125,8 @@ nav a{font-size:16px;min-height:44px}
 .page-research>.research-topics,.page-research>.research-band>.project{width:min(980px,calc(100% - 64px));margin-inline:auto}
 @media(max-width:833px){.page-research>.research-topics,.page-research>.research-band>.project{width:calc(100% - 48px)}}
 @media(max-width:640px){.page-research>.research-topics,.page-research>.research-band>.project{width:calc(100% - 40px)}}
+
+/* Shared navigation */
+.header { background: var(--canvas); }
+.header :is(.wordmark, .menu-toggle, nav a) { color: var(--ink); }
+.header nav a:hover, .header nav a:focus-visible { color: var(--blue); }

@@ -36,6 +36,7 @@
       }
     }
 
+    // Keep earth-start.webp in sync with the first draw (1100px canvas, reduced motion).
     let turns = 0.12;
     function draw() {
       const offset = Math.round(turns * width);
